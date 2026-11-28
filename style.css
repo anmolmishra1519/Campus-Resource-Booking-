@@ -1,0 +1,36 @@
+:root{--bg:#eef2f4;--c:#fff;--t:#12262f;--m:#5c6f77;--p:#0f6b6b;--pt:#fff;--ok:#16794c;--bad:#b3261e;--w:#a86a00;--b:#d5dee2;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0e191d;--c:#152329;--t:#e4eef1;--m:#93a8b0;--p:#4fc3c3;--pt:#06201f;--ok:#5fd29b;--bad:#ff8a80;--w:#f0b84a;--b:#26383f;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.5 "Bahnschrift","Segoe UI",system-ui,sans-serif}
+header{background:var(--c);border-bottom:1px solid var(--b);padding:.6rem 1.2rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem}
+.logo{font-weight:700;font-size:1.05rem;letter-spacing:.2px}
+nav{display:flex;flex-wrap:wrap;gap:.25rem;flex:1}
+nav a{color:var(--m);text-decoration:none;padding:.35rem .7rem;border-radius:6px}
+nav a.on,nav a:hover{background:var(--bg);color:var(--t)}
+.who{font-size:.9rem;color:var(--m)}
+main{max-width:1060px;margin:0 auto;padding:1.4rem 1rem 3rem}
+h1,h2,h3{line-height:1.2;margin:.2rem 0 .8rem}
+.card{background:var(--c);border:1px solid var(--b);border-radius:8px;padding:1rem;margin-bottom:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.8rem;margin-bottom:1rem}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.stat b{display:block;font-size:2rem;line-height:1.1}.stat span{color:var(--m);font-size:.9rem}
+label{display:block;margin-bottom:.7rem;font-size:.9rem;color:var(--m)}
+input,select{display:block;width:100%;margin-top:.2rem;padding:.5rem .6rem;border:1px solid var(--b);border-radius:6px;background:var(--bg);color:var(--t);font:inherit}
+.row{display:flex;gap:.7rem}.row label{flex:1}
+.btn{background:var(--p);color:var(--pt);border:0;border-radius:6px;padding:.55rem 1rem;font:inherit;font-weight:600;cursor:pointer}
+.btn.s{padding:.2rem .6rem;font-size:.85rem}.btn.g{background:transparent;color:var(--t);border:1px solid var(--b)}
+.btn.d{background:var(--bad);color:#fff}
+:focus-visible{outline:3px solid var(--p);outline-offset:2px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid var(--b);white-space:nowrap}
+th{color:var(--m);font-weight:600}
+.tag{display:inline-block;padding:.05rem .5rem;border-radius:99px;font-size:.8rem;border:1px solid currentColor}
+.APPROVED,.free{color:var(--ok)}.PENDING{color:var(--w)}.CANCELLED,.REJECTED,.busy{color:var(--bad)}.COMPLETED{color:var(--m)}
+.bar{height:10px;background:var(--bg);border-radius:5px;min-width:120px;overflow:hidden}.bar i{display:block;height:100%;background:var(--p)}
+.login{max-width:380px;margin:8vh auto}
+.demo{font-size:.85rem;color:var(--m);margin-top:1rem}.demo code{display:block}
+.filters{display:flex;flex-wrap:wrap;gap:.7rem}.filters label{flex:1;min-width:140px}
+.note{padding:.4rem 0;border-bottom:1px solid var(--b);font-size:.92rem}.muted{color:var(--m)}
+#toast{position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);background:var(--t);color:var(--bg);padding:.6rem 1rem;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw}
+#toast.show{opacity:1}#toast.bad{background:var(--bad);color:#fff}
